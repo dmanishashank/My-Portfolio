@@ -926,54 +926,11 @@ body {
 }
 
 /* --------------------------------------------------------------------------
-   9. HERO VISUAL / 8-BIT CHARACTER STATUS CARD (Right)
+   9. HERO PORTRAIT (Right)
    -------------------------------------------------------------------------- */
 .hero-visual {
     display: flex;
     justify-content: center;
-}
-
-.character-card {
-    width: 100%;
-    max-width: 400px;
-    background: var(--bg-card);
-    border: 4px solid var(--pixel-border-color);
-    box-shadow: 
-        -4px 0 0 0 var(--pixel-border-color),
-        4px 0 0 0 var(--pixel-border-color),
-        0 -4px 0 0 var(--pixel-border-color),
-        0 4px 0 0 var(--pixel-border-color),
-        8px 8px 0 0 var(--pixel-shadow-color);
-    padding: 1.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
-    position: relative;
-}
-
-/* Top bar of Character Card */
-.character-card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 3px solid var(--pixel-border-color);
-    padding-bottom: 0.6rem;
-}
-
-.character-card-title {
-    font-family: var(--font-pixel);
-    font-size: 0.7rem;
-    color: var(--accent-yellow);
-    text-transform: uppercase;
-}
-
-.character-level-badge {
-    font-family: var(--font-pixel);
-    font-size: 0.6rem;
-    padding: 0.2rem 0.5rem;
-    background: var(--accent-red);
-    color: #fff;
-    border: 2px solid var(--pixel-border-color);
 }
 
 /* Avatar Frame */
@@ -1003,89 +960,6 @@ body {
 
 .avatar-frame:hover .avatar-image {
     transform: scale(1.05);
-}
-
-/* RPG Stat Bars (HP, MP, EXP) */
-.character-stats {
-    display: flex;
-    flex-direction: column;
-    gap: 0.65rem;
-}
-
-.stat-row {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-}
-
-.stat-header {
-    display: flex;
-    justify-content: space-between;
-    font-family: var(--font-pixel);
-    font-size: 0.6rem;
-    color: var(--text-primary);
-}
-
-.stat-bar-outer {
-    width: 100%;
-    height: 14px;
-    background: var(--bg-surface-alt);
-    border: 2px solid var(--pixel-border-color);
-    position: relative;
-    overflow: hidden;
-}
-
-.stat-bar-inner {
-    height: 100%;
-    position: relative;
-}
-
-.stat-bar-inner.hp {
-    width: 100%;
-    background: linear-gradient(90deg, #ff2a5f, #ff5722);
-}
-
-.stat-bar-inner.mp {
-    width: 90%;
-    background: linear-gradient(90deg, #00d2ff, #00f0ff);
-}
-
-.stat-bar-inner.exp {
-    width: 75%;
-    background: linear-gradient(90deg, #39ff14, #2a9d8f);
-}
-
-/* Pixel Stripes inside meter */
-.stat-bar-inner::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: repeating-linear-gradient(
-        90deg,
-        transparent 0px,
-        transparent 8px,
-        rgba(0, 0, 0, 0.25) 8px,
-        rgba(0, 0, 0, 0.25) 10px
-    );
-}
-
-/* Character Attributes Pills */
-.character-skills-pills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    border-top: 2px dashed var(--pixel-border-color);
-    padding-top: 0.85rem;
-}
-
-.pixel-pill {
-    font-family: var(--font-pixel);
-    font-size: 0.55rem;
-    padding: 0.25rem 0.5rem;
-    background: var(--bg-surface-alt);
-    color: var(--text-primary);
-    border: 2px solid var(--pixel-border-color);
-    box-shadow: 1px 1px 0 0 var(--pixel-border-color);
 }
 
 /* --------------------------------------------------------------------------
@@ -2990,10 +2864,6 @@ body {
     
     .pixel-btn {
         width: 100%;
-    }
-    
-    .character-card {
-        padding: 1rem;
     }
     
     .stat-card {
